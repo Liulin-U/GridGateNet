@@ -1,0 +1,5 @@
+model,configuration,parameters_millions,mean_dice,pooled_dice,pooled_iou,false_alarm_rate
+GridGateNet,GridGateNet,27.971,90.03,87.48,77.75,14.57
+GridGateNet_SingleStream,Single path,27.972,86.59,80.90,67.93,35.50
+GridGateNet_WithoutASPP,No ASPP,16.952,89.61,87.98,78.54,21.93
+GridGateNet_WithoutGridAttention,No in-block attention,27.752,89.80,85.82,75.16,43.43

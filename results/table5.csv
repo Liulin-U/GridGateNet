@@ -1,0 +1,7 @@
+metric,label,before,after,change
+fp,False-positive pixels,17627,15577,-2050
+detected_components,Correctly detected cracks (counted per tile),517,517,0
+false_alarm_rate,False alarm rate (%),14.57,10.82,-3.75
+precision,Pooled precision (%),86.07,87.49,+1.42
+recall,Pooled recall (%),88.94,88.94,0.00
+pooled_iou,Pooled IoU (%),77.75,78.90,+1.15

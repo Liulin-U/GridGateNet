@@ -1,0 +1,112 @@
+project:
+  name: VIRTUAL_CRACKS
+  result_dir: runs
+  case_name: paper
+  seed: 42
+data:
+  root_dir: dataset
+  train_split: train
+  val_split: val
+  test_split: test
+  image_folder: images
+  mask_folder: labels
+  input_mode: single
+  in_channels: 3
+  out_channels: 1
+  image_size: 512
+  mask_threshold: 127
+  image_exts:
+  - .png
+  - .jpg
+  - .jpeg
+  - .bmp
+  - .tif
+  - .tiff
+  require_disjoint_camera_points: true
+experiment:
+  run_multiple_models: false
+  model_names:
+  - GridGateNet_WithoutASPP
+  single_model_name: GridGateNet_WithoutASPP
+smp:
+  encoder_name: resnet34
+  encoder_weights: null
+  activation: null
+train:
+  batch_size: 8
+  num_workers: 4
+  num_epochs: 100
+  learning_rate: 3.0e-05
+  optimizer: adamw
+  weight_decay: 0.0001
+  scheduler: cosine
+  enable_amp: false
+  device: cuda
+  save_interval: 1
+  monitor_metric: val_positive_dice
+  monitor_mode: max
+  gradient_clip_norm: 1.0
+  diagnostics: true
+loss:
+  name: bce_dice
+  bce_weight: 0.5
+  dice_weight: 0.5
+  smooth: 1.0e-06
+  empty_target_mode: ignore
+metrics:
+  names:
+  - mae
+  - iou
+  - dice
+  threshold: 0.5
+  average: binary
+eval:
+  batch_size: 8
+  num_workers: 4
+  device: cuda
+  mode: test
+  checkpoint_name: best_model.pth
+inference:
+  mode: sliding
+  overlap: 256
+  batch_size: 1
+  blending: hann
+  device: cuda
+  checkpoint_name: best_model.pth
+  threshold: 0.5
+  save_result: true
+  save_folder: inference
+  save_comparison: true
+  save_mask: true
+checkpoint:
+  best_name: best_model.pth
+  last_name: last_model.pth
+  save_optimizer: true
+  resume: false
+  resume_path: null
+logging:
+  save_log: true
+  log_name: train_log.csv
+  log_metrics:
+  - train_loss
+  - val_loss
+  - val_mae
+  - val_iou
+  - val_dice
+  - learning_rate
+  - train_bce
+  - train_dice_loss
+  - train_grad_norm
+  - train_amp_skipped_steps
+  - train_probability_mean
+  - train_pred_positive_fraction
+  - val_positive_dice
+  - val_positive_recall
+  - val_empty_fp_rate
+  - val_pixel_precision
+  - val_pixel_recall
+  - val_pred_positive_fraction
+  - val_probability_mean
+  save_curve: true
+  save_val_prediction: true
+  val_vis_interval: 10

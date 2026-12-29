@@ -1,0 +1,205 @@
+{
+  "torch": "2.5.1+cu121",
+  "device": "cuda",
+  "hardware": "NVIDIA GeForce RTX 3090",
+  "models": {
+    "GridGateNet": {
+      "epoch": 54,
+      "tiles": 1058,
+      "parameters": 27971125,
+      "raw": {
+        "tp": 108917,
+        "fp": 17627,
+        "fn": 13543,
+        "tn": 277208265,
+        "mean_dice_pct": 90.02551,
+        "mean_iou_pct": 83.205748,
+        "pooled_dice_pct": 87.482129,
+        "pooled_iou_pct": 77.749541,
+        "pooled_precision_pct": 86.070458,
+        "pooled_recall_pct": 88.940879,
+        "false_alarm_tiles": 101,
+        "false_alarm_rate_pct": 14.574315
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 822.78,
+      "filtered": {
+        "tp": 108917,
+        "fp": 15577,
+        "fn": 13543,
+        "tn": 277210315,
+        "mean_dice_pct": 90.074488,
+        "mean_iou_pct": 83.285934,
+        "pooled_dice_pct": 88.20833,
+        "pooled_iou_pct": 78.904207,
+        "pooled_precision_pct": 87.48775,
+        "pooled_recall_pct": 88.940879,
+        "false_alarm_tiles": 75,
+        "false_alarm_rate_pct": 10.822511
+      },
+      "gt_covered_pixels": 122460,
+      "gt_components": 533,
+      "detected_before": 517,
+      "detected_after": 517,
+      "different_pixels_raw_filtered": [
+        0,
+        0
+      ]
+    },
+    "SMP_DeepLabV3": {
+      "epoch": 70,
+      "tiles": 1058,
+      "parameters": 26007105,
+      "raw": {
+        "tp": 101138,
+        "fp": 85733,
+        "fn": 21322,
+        "tn": 277140159,
+        "mean_dice_pct": 71.389645,
+        "mean_iou_pct": 56.902469,
+        "pooled_dice_pct": 65.391442,
+        "pooled_iou_pct": 48.578963,
+        "pooled_precision_pct": 54.121827,
+        "pooled_recall_pct": 82.5886,
+        "false_alarm_tiles": 213,
+        "false_alarm_rate_pct": 30.735931
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 30.51
+    },
+    "SMP_Linknet": {
+      "epoch": 91,
+      "tiles": 1058,
+      "parameters": 21771937,
+      "raw": {
+        "tp": 107318,
+        "fp": 34453,
+        "fn": 15142,
+        "tn": 277191439,
+        "mean_dice_pct": 86.782424,
+        "mean_iou_pct": 78.781698,
+        "pooled_dice_pct": 81.230439,
+        "pooled_iou_pct": 68.393313,
+        "pooled_precision_pct": 75.698133,
+        "pooled_recall_pct": 87.635146,
+        "false_alarm_tiles": 333,
+        "false_alarm_rate_pct": 48.051948
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 19.26
+    },
+    "SMP_Unet": {
+      "epoch": 82,
+      "tiles": 1058,
+      "parameters": 24436369,
+      "raw": {
+        "tp": 106962,
+        "fp": 24891,
+        "fn": 15498,
+        "tn": 277201001,
+        "mean_dice_pct": 87.794523,
+        "mean_iou_pct": 80.111103,
+        "pooled_dice_pct": 84.11839,
+        "pooled_iou_pct": 72.589938,
+        "pooled_precision_pct": 81.122159,
+        "pooled_recall_pct": 87.344439,
+        "false_alarm_tiles": 170,
+        "false_alarm_rate_pct": 24.531025
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 19.37
+    },
+    "SMP_UnetPlusPlus": {
+      "epoch": 79,
+      "tiles": 1058,
+      "parameters": 26078609,
+      "raw": {
+        "tp": 108080,
+        "fp": 24401,
+        "fn": 14380,
+        "tn": 277201491,
+        "mean_dice_pct": 88.52146,
+        "mean_iou_pct": 80.930753,
+        "pooled_dice_pct": 84.788245,
+        "pooled_iou_pct": 73.593398,
+        "pooled_precision_pct": 81.58151,
+        "pooled_recall_pct": 88.25739,
+        "false_alarm_tiles": 182,
+        "false_alarm_rate_pct": 26.262626
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 28.77
+    },
+    "GridGateNet_SingleStream": {
+      "epoch": 80,
+      "tiles": 1058,
+      "parameters": 27972125,
+      "raw": {
+        "tp": 104937,
+        "fp": 32020,
+        "fn": 17523,
+        "tn": 277193872,
+        "mean_dice_pct": 86.588179,
+        "mean_iou_pct": 78.968642,
+        "pooled_dice_pct": 80.902177,
+        "pooled_iou_pct": 67.929182,
+        "pooled_precision_pct": 76.620399,
+        "pooled_recall_pct": 85.690838,
+        "false_alarm_tiles": 246,
+        "false_alarm_rate_pct": 35.497835
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 156.57
+    },
+    "GridGateNet_WithoutASPP": {
+      "epoch": 95,
+      "tiles": 1058,
+      "parameters": 16951861,
+      "raw": {
+        "tp": 109849,
+        "fp": 17412,
+        "fn": 12611,
+        "tn": 277208480,
+        "mean_dice_pct": 89.61392,
+        "mean_iou_pct": 82.927921,
+        "pooled_dice_pct": 87.977383,
+        "pooled_iou_pct": 78.535375,
+        "pooled_precision_pct": 86.317882,
+        "pooled_recall_pct": 89.701943,
+        "false_alarm_tiles": 152,
+        "false_alarm_rate_pct": 21.933622
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 144.2
+    },
+    "GridGateNet_WithoutGridAttention": {
+      "epoch": 87,
+      "tiles": 1058,
+      "parameters": 27752131,
+      "raw": {
+        "tp": 109980,
+        "fp": 23859,
+        "fn": 12480,
+        "tn": 277202033,
+        "mean_dice_pct": 89.804901,
+        "mean_iou_pct": 83.143654,
+        "pooled_dice_pct": 85.821638,
+        "pooled_iou_pct": 75.164538,
+        "pooled_precision_pct": 82.173358,
+        "pooled_recall_pct": 89.808917,
+        "false_alarm_tiles": 301,
+        "false_alarm_rate_pct": 43.434343
+      },
+      "count_mismatches": 0,
+      "mismatches": [],
+      "elapsed_seconds": 119.07
+    }
+  }
+}

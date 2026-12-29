@@ -1,0 +1,4 @@
+group,tile_count,tiles_with_fp_before,tiles_with_fp_after,removed_fp_pixels
+crack_free_empty_mask,199,24,0,1794
+crack_free_nonempty_mask,494,77,75,91
+crack_containing,365,,,165

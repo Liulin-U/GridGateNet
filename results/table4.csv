@@ -1,0 +1,6 @@
+model,model_label,mean_dice,mean_iou,pooled_dice,pooled_iou,false_alarm_rate
+GridGateNet,GridGateNet,90.03,83.21,87.48,77.75,14.57
+SMP_Unet,U-Net,87.79,80.11,84.12,72.59,24.53
+SMP_UnetPlusPlus,U-Net++,88.52,80.93,84.79,73.59,26.26
+SMP_Linknet,LinkNet,86.78,78.78,81.23,68.39,48.05
+SMP_DeepLabV3,DeepLabV3,71.39,56.90,65.39,48.58,30.74
